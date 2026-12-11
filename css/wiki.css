@@ -1,0 +1,21 @@
+.wiki{margin:0;background:#4C1D95;color:#fff;font-family:'Inter',system-ui,sans-serif}
+.top{max-width:1120px;margin:0 auto;padding:20px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.top nav{display:flex;flex-wrap:wrap;gap:24px}.top nav a{min-height:44px;display:flex;align-items:center}
+.brand{font-family:'Anton',Impact,sans-serif;font-size:24px;letter-spacing:.08em}
+.wrap{max-width:1120px;margin:0 auto;padding:24px 24px 96px}
+.wrap h1{margin:0 0 12px;font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(48px,9vw,96px);line-height:1;text-shadow:5px 5px 0 #12062E}
+.lead{max-width:680px;font-size:18px;line-height:1.6;color:#F3EEFF}
+.pill{display:inline-block;padding:4px 12px;border-radius:999px;background:#fff;color:#1E1B4B;font-size:14px;font-weight:500}
+.tools{display:flex;flex-wrap:wrap;gap:16px;align-items:end;margin:32px 0}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+input,select,textarea{min-height:44px;box-sizing:border-box;padding:10px 12px;border:3px solid #12062E;border-radius:6px;font:inherit;background:#fff;color:#1E1B4B}
+.btn2{min-height:48px;padding:0 28px;border:2px solid #fff;border-radius:8px;background:#D7263D;color:#fff;font:inherit;font-weight:500;cursor:pointer}
+.btn2:hover{background:#fff;color:#B91C1C}
+.c[hidden]{display:none}
+.del{margin-top:16px;min-height:44px;padding:0 16px;border:2px solid #B91C1C;border-radius:6px;background:#fff;color:#B91C1C;font:inherit;font-weight:500;cursor:pointer}
+.static .del{display:none}
+#admin{margin-top:64px;background:#1D4ED8;border:3px solid #12062E;box-shadow:6px 6px 0 #12062E;border-radius:6px;padding:28px}
+#admin h2{margin:0 0 20px;font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase}
+#form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;align-items:end}
+#form .wide{grid-column:1/-1}
+.pie{max-width:1120px;margin:0 auto;padding:0 24px 48px;color:#E9D5FF;font-size:14px;line-height:1.6}

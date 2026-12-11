@@ -1,0 +1,17 @@
+INSERT INTO personajes (nombre, kanji, tipo, rol, historia) VALUES
+('Yuji Itadori', '虎杖悠仁', 'aliado', 'HECHICERO · PROTAGONISTA', 'Estudiante con una fuerza física fuera de lo común. Al comerse el dedo de Sukuna se vuelve su recipiente. Se hace hechicero para cumplir el deseo de su abuelo: ayudar a los demás.'),
+('Megumi Fushiguro', '伏黒恵', 'aliado', 'HECHICERO', 'Usa la Técnica de las Diez Sombras para invocar shikigami. Su padre lo vendió al clan Zen''in de niño y Gojo lo tomó bajo su cuidado. Quiere salvar a la gente buena, y a su hermanastra Tsumiki.'),
+('Nobara Kugisaki', '釘崎野薔薇', 'aliado', 'HECHICERA', 'Criada en un pueblo pequeño, se mudó a Tokio para ser ella misma. Pelea con martillo, clavos y la Técnica del Muñeco de Paja, y no se deja intimidar por nadie.'),
+('Satoru Gojo', '五条悟', 'aliado', 'PROFESOR · GRADO ESPECIAL', 'Con los Seis Ojos y el Infinito, es el hechicero más fuerte. Como profesor quiere formar una nueva generación que reforme el mundo jujutsu desde dentro.'),
+('Kento Nanami', '七海建人', 'aliado', 'HECHICERO · GRADO 1', 'Dejó el mundo jujutsu para ser oficinista y regresó a él. Es sensato y responsable, y su técnica divide al enemigo en una proporción de 7 a 3.'),
+('Maki Zen''in', '禪院真希', 'aliado', 'HECHICERA', 'Nacida en el clan Zen''in con casi nada de energía maldita, pelea con armas malditas. Quiere llegar a la cima de su clan y cambiarlo desde arriba.'),
+('Toge Inumaki', '狗巻棘', 'aliado', 'HECHICERO', 'Su Habla Maldita obliga a obedecer sus palabras, pero lo daña a él. Por eso se comunica solo con ingredientes de onigiri.'),
+('Panda', 'パンダ', 'aliado', 'CADÁVER MALDITO', 'Un cadáver con conciencia propia creado por el director Yaga. Es tranquilo y amable, y se ve a sí mismo como parte de su grupo de compañeros.'),
+('Aoi Todo', '東堂葵', 'aliado', 'HECHICERO · KIOTO', 'Estudiante de Kioto, fan de una idol, que ve a Yuji como su hermano. Su técnica Boogie Woogie intercambia posiciones con un aplauso.'),
+('Yuta Okkotsu', '乙骨憂太', 'especial', 'GRADO ESPECIAL', 'Protagonista de la película Jujutsu Kaisen 0. Lo atormenta Rika, la maldición de su amiga de infancia. Gojo lo acoge en el colegio para que aprenda a controlarla.'),
+('Choso', '脹相', 'especial', 'MEDIO MALDICIÓN', 'Hermano mayor de los Vientres de la Pintura de la Muerte. Controla la sangre y termina considerando a Yuji su hermano menor.'),
+('Toji Fushiguro', '伏黒甚爾', 'especial', 'ASESINO A SUELDO', 'Del clan Zen''in y sin energía maldita, se volvió el Asesino de Hechiceros. Es el padre de Megumi y una pieza clave en el pasado de Gojo.'),
+('Ryomen Sukuna', '両面宿儺', 'villano', 'REY DE LAS MALDICIONES', 'Un hechicero de hace mil años cuyos 20 dedos se convirtieron en objetos malditos. Vive dentro de Yuji y espera su oportunidad.'),
+('Suguru Geto', '夏油傑', 'villano', 'USUARIO DE MALDICIONES', 'Antiguo mejor amigo de Gojo. Tras una misión que lo marca, desprecia a los no hechiceros y lidera un grupo que absorbe y controla maldiciones.'),
+('Mahito', '真人', 'villano', 'MALDICIÓN · GRADO ESPECIAL', 'Nace del miedo de los humanos hacia otros humanos. Transforma almas y cuerpos, y disfruta jugando con la vida de las personas.'),
+('Kenjaku', '羂索', 'villano', 'MENTE MAESTRA', 'Un manipulador que cambia de cuerpo y mueve las piezas en las sombras. Está detrás de los grandes planes, como la trampa de Shibuya.');

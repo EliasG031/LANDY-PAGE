@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki de personajes | Jujutsu Kaisen</title>
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500&amp;family=Noto+Serif+JP:wght@900&amp;display=swap">
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/wiki.css">
+</head>
+<body class="wiki">
+<header class="top"><a class="brand" href="../index.html">JUJUTSU KAISEN</a>
+<nav><a href="../index.html#historia">La historia</a><a href="../index.html#personajes">Personajes</a><a href="personajes.html" aria-current="page">Wiki</a></nav></header>
+<main class="wrap">
+<h1>Wiki de personajes</h1>
+<p class="lead">Catálogo leído desde XML y transformado con XSLT. <span id="modo" class="pill">Cargando…</span></p>
+<div class="tools">
+<label>Buscar<input id="q" type="search" placeholder="Nombre del personaje"></label>
+<label>Tipo<select id="tipo"><option value="">Todos</option><option value="aliado">Aliados</option><option value="villano">Villanos</option><option value="especial">Especiales</option></select></label>
+<output id="total"></output>
+</div>
+<div id="catalogo" aria-live="polite"></div>
+<section id="admin" hidden>
+<h2>Agregar personaje</h2>
+<form id="form">
+<label>Nombre<input name="nombre" required maxlength="60"></label>
+<label>Kanji<input name="kanji" required maxlength="20"></label>
+<label>Tipo<select name="tipo"><option value="aliado">Aliado</option><option value="villano">Villano</option><option value="especial">Especial</option></select></label>
+<label>Rol<input name="rol" required maxlength="60" placeholder="HECHICERO"></label>
+<label class="wide">Historia<textarea name="historia" required rows="3" maxlength="500"></textarea></label>
+<label>Token de administrador<input name="token" type="password" required autocomplete="off"></label>
+<button class="btn2" type="submit">Guardar</button>
+</form>
+<p id="msg" role="status"></p>
+</section>
+</main>
+<footer class="pie">Página de fans sin fines de lucro. Jujutsu Kaisen pertenece a Gege Akutami y a sus respectivos titulares de derechos.</footer>
+<script src="../js/config.js"></script>
+<script src="../js/app.js"></script>
+</body>
+</html>

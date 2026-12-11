@@ -1,0 +1,8 @@
+<!ELEMENT catalogo (personaje+)>
+<!ATTLIST catalogo version CDATA #REQUIRED titulo CDATA #REQUIRED>
+<!ELEMENT personaje (nombre, kanji, rol, historia)>
+<!ATTLIST personaje id ID #REQUIRED tipo (aliado|villano|especial) #REQUIRED>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT kanji (#PCDATA)>
+<!ELEMENT rol (#PCDATA)>
+<!ELEMENT historia (#PCDATA)>

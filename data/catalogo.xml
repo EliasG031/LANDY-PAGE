@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "catalogo.dtd">
+<catalogo version="1.0" titulo="Wiki de Jujutsu Kaisen">
+ <personaje id="p1" tipo="aliado">
+  <nombre>Yuji Itadori</nombre>
+  <kanji>虎杖悠仁</kanji>
+  <rol>HECHICERO · PROTAGONISTA</rol>
+  <historia>Estudiante con una fuerza física fuera de lo común. Al comerse el dedo de Sukuna se vuelve su recipiente. Se hace hechicero para cumplir el deseo de su abuelo: ayudar a los demás.</historia>
+ </personaje>
+ <personaje id="p2" tipo="aliado">
+  <nombre>Megumi Fushiguro</nombre>
+  <kanji>伏黒恵</kanji>
+  <rol>HECHICERO</rol>
+  <historia>Usa la Técnica de las Diez Sombras para invocar shikigami. Su padre lo vendió al clan Zen'in de niño y Gojo lo tomó bajo su cuidado. Quiere salvar a la gente buena, y a su hermanastra Tsumiki.</historia>
+ </personaje>
+ <personaje id="p3" tipo="aliado">
+  <nombre>Nobara Kugisaki</nombre>
+  <kanji>釘崎野薔薇</kanji>
+  <rol>HECHICERA</rol>
+  <historia>Criada en un pueblo pequeño, se mudó a Tokio para ser ella misma. Pelea con martillo, clavos y la Técnica del Muñeco de Paja, y no se deja intimidar por nadie.</historia>
+ </personaje>
+ <personaje id="p4" tipo="aliado">
+  <nombre>Satoru Gojo</nombre>
+  <kanji>五条悟</kanji>
+  <rol>PROFESOR · GRADO ESPECIAL</rol>
+  <historia>Con los Seis Ojos y el Infinito, es el hechicero más fuerte. Como profesor quiere formar una nueva generación que reforme el mundo jujutsu desde dentro.</historia>
+ </personaje>
+ <personaje id="p5" tipo="aliado">
+  <nombre>Kento Nanami</nombre>
+  <kanji>七海建人</kanji>
+  <rol>HECHICERO · GRADO 1</rol>
+  <historia>Dejó el mundo jujutsu para ser oficinista y regresó a él. Es sensato y responsable, y su técnica divide al enemigo en una proporción de 7 a 3.</historia>
+ </personaje>
+ <personaje id="p6" tipo="aliado">
+  <nombre>Maki Zen'in</nombre>
+  <kanji>禪院真希</kanji>
+  <rol>HECHICERA</rol>
+  <historia>Nacida en el clan Zen'in con casi nada de energía maldita, pelea con armas malditas. Quiere llegar a la cima de su clan y cambiarlo desde arriba.</historia>
+ </personaje>
+ <personaje id="p7" tipo="aliado">
+  <nombre>Toge Inumaki</nombre>
+  <kanji>狗巻棘</kanji>
+  <rol>HECHICERO</rol>
+  <historia>Su Habla Maldita obliga a obedecer sus palabras, pero lo daña a él. Por eso se comunica solo con ingredientes de onigiri.</historia>
+ </personaje>
+ <personaje id="p8" tipo="aliado">
+  <nombre>Panda</nombre>
+  <kanji>パンダ</kanji>
+  <rol>CADÁVER MALDITO</rol>
+  <historia>Un cadáver con conciencia propia creado por el director Yaga. Es tranquilo y amable, y se ve a sí mismo como parte de su grupo de compañeros.</historia>
+ </personaje>
+ <personaje id="p9" tipo="aliado">
+  <nombre>Aoi Todo</nombre>
+  <kanji>東堂葵</kanji>
+  <rol>HECHICERO · KIOTO</rol>
+  <historia>Estudiante de Kioto, fan de una idol, que ve a Yuji como su hermano. Su técnica Boogie Woogie intercambia posiciones con un aplauso.</historia>
+ </personaje>
+ <personaje id="p10" tipo="especial">
+  <nombre>Yuta Okkotsu</nombre>
+  <kanji>乙骨憂太</kanji>
+  <rol>GRADO ESPECIAL</rol>
+  <historia>Protagonista de la película Jujutsu Kaisen 0. Lo atormenta Rika, la maldición de su amiga de infancia. Gojo lo acoge en el colegio para que aprenda a controlarla.</historia>
+ </personaje>
+ <personaje id="p11" tipo="especial">
+  <nombre>Choso</nombre>
+  <kanji>脹相</kanji>
+  <rol>MEDIO MALDICIÓN</rol>
+  <historia>Hermano mayor de los Vientres de la Pintura de la Muerte. Controla la sangre y termina considerando a Yuji su hermano menor.</historia>
+ </personaje>
+ <personaje id="p12" tipo="especial">
+  <nombre>Toji Fushiguro</nombre>
+  <kanji>伏黒甚爾</kanji>
+  <rol>ASESINO A SUELDO</rol>
+  <historia>Del clan Zen'in y sin energía maldita, se volvió el Asesino de Hechiceros. Es el padre de Megumi y una pieza clave en el pasado de Gojo.</historia>
+ </personaje>
+ <personaje id="p13" tipo="villano">
+  <nombre>Ryomen Sukuna</nombre>
+  <kanji>両面宿儺</kanji>
+  <rol>REY DE LAS MALDICIONES</rol>
+  <historia>Un hechicero de hace mil años cuyos 20 dedos se convirtieron en objetos malditos. Vive dentro de Yuji y espera su oportunidad.</historia>
+ </personaje>
+ <personaje id="p14" tipo="villano">
+  <nombre>Suguru Geto</nombre>
+  <kanji>夏油傑</kanji>
+  <rol>USUARIO DE MALDICIONES</rol>
+  <historia>Antiguo mejor amigo de Gojo. Tras una misión que lo marca, desprecia a los no hechiceros y lidera un grupo que absorbe y controla maldiciones.</historia>
+ </personaje>
+ <personaje id="p15" tipo="villano">
+  <nombre>Mahito</nombre>
+  <kanji>真人</kanji>
+  <rol>MALDICIÓN · GRADO ESPECIAL</rol>
+  <historia>Nace del miedo de los humanos hacia otros humanos. Transforma almas y cuerpos, y disfruta jugando con la vida de las personas.</historia>
+ </personaje>
+ <personaje id="p16" tipo="villano">
+  <nombre>Kenjaku</nombre>
+  <kanji>羂索</kanji>
+  <rol>MENTE MAESTRA</rol>
+  <historia>Un manipulador que cambia de cuerpo y mueve las piezas en las sombras. Está detrás de los grandes planes, como la trampa de Shibuya.</historia>
+ </personaje>
+</catalogo>
