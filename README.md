@@ -12,7 +12,7 @@
 
 **Jujutsu Kaisen Wiki**: landing page y wiki de personajes del manga y anime Jujutsu Kaisen.
 
-🔗 **Aplicación publicada:** https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/ _(reemplaza por tu enlace de GitHub Pages)_
+🔗 **Aplicación publicada:** https://eliasg031.github.io/LANDY-PAGE/
 
 ## 3. Introducción
 
