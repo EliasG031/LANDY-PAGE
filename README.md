@@ -6,7 +6,6 @@
 |---|---|
 | Nombre completo | Elías Rafael González Almazán |
 | Número de control | IS21110116 |
-| Grupo | _(escribe aquí tu grupo)_ |
 | Carrera | Ingeniería en Sistemas Computacionales, ITESI |
 
 ## 2. Nombre del proyecto
